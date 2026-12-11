@@ -43,7 +43,7 @@ requests==2.32.3
 rlp==4.1.0
 sqlparse==0.5.5
 toolz==1.1.0
-types-requests==2.32.0.20241016
+types-requests==2.33.0.20261030
 typing_extensions==4.12.2
 urllib3==2.2.3
 web3==7.16.0
